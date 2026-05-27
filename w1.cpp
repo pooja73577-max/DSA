@@ -1,18 +1,20 @@
-#include<bits/stdc++.h>
+ #include<bits/stdc++.h>
  using namespace std;
 int main(){
-    int  n , sum =0;
-
+    int n;
     cin>>n;
-        int original = n;
-    while (n>0){
-       int  rem = n%10;
-       sum = sum +( rem * rem *rem);
-       n = n/10;
+   int cnt = 0;
+  for(int i =1;i*i<=n;i++){
+    if(n%i==0)
+    cnt++;
+    if((n/i) !=0)
+    cnt++;
 
-    }
-    if(original==sum)
-    cout<<"true";
-    else
-    cout<<"false";
+
+  }
+  if(cnt==2)
+    cout<<"prime";
+    else 
+    cout<<" not prime";
+    
 }
