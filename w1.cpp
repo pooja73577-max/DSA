@@ -1,20 +1,31 @@
- #include<bits/stdc++.h>
+/* #include<bits/stdc++.h>
  using namespace std;
 int main(){
-    int n;
-    cin>>n;
-   int cnt = 0;
-  for(int i =1;i*i<=n;i++){
-    if(n%i==0)
-    cnt++;
-    if((n/i) !=0)
-    cnt++;
+    int n,gcd,i,x;
+   cin>>n>>x;
+    for(i =1;i<=min(n,x);i++){
+       if(n%i==0 && x%i==0){
+        gcd = i;
+       }
 
 
-  }
-  if(cnt==2)
-    cout<<"prime";
-    else 
-    cout<<" not prime";
-    
+}  cout<<"gcd"<<gcd;
+
+} */
+
+#include<bits/stdc++.h>
+using namespace std;
+int main(){
+     int a ,b,gcd , x,y;
+     cin>>a>>b;
+     while(a>0&&b>0){
+        if(a>b) a = a%b;
+        else b = b%a;
+
+     }
+     if(a==0)
+     cout<<b;
+     else 
+     cout<<a;
 }
+
