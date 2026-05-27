@@ -21,7 +21,7 @@ int main(){
      while(a>0&&b>0){
         if(a>b) a = a%b;
         else b = b%a;
-
+// daily practice 
      }
      if(a==0)
      cout<<b;
